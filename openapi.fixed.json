@@ -39739,7 +39739,10 @@
               "type": "string"
             },
             "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "123456"
+            ]
           },
           "overlay_application_level": {
             "$ref": "#/components/schemas/AdGroupBaseOverlayApplicationLevel"
@@ -40100,7 +40103,10 @@
               "type": "string"
             },
             "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "123456"
+            ]
           },
           "overlay_application_level": {
             "$ref": "#/components/schemas/AdGroupBatchResponseDataOverlayApplicationLevel"
@@ -40281,7 +40287,10 @@
               "type": "string"
             },
             "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "123456"
+            ]
           },
           "overlay_application_level": {
             "$ref": "#/components/schemas/AdGroupCreateCreateOverlayApplicationLevel"
@@ -40811,7 +40820,10 @@
               "type": "string"
             },
             "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "123456"
+            ]
           },
           "overlay_application_level": {
             "$ref": "#/components/schemas/AdGroupUpdateBatchUpdateOverlayApplicationLevel"
@@ -46822,15 +46834,15 @@
             "pattern": "^\\d\u002B$",
             "type": "string",
             "description": "Setting this field does nothing. The ad account ID gets set from the path parameter.",
-            "example": "549755885175",
-            "deprecated": true
+            "deprecated": true,
+            "example": "549755885175"
           },
           "default_ad_group_budget_in_micro_currency": {
             "type": "integer",
             "description": "Setting this field does nothing.",
             "nullable": true,
-            "example": 0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 0
           }
         },
         "description": "Single campaign update item with update-specific bid options."
@@ -47044,8 +47056,8 @@
             "type": "integer",
             "description": "Setting this field does nothing.",
             "nullable": true,
-            "example": 0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 0
           },
           "is_campaign_budget_optimization": {
             "type": "boolean",
@@ -47079,8 +47091,8 @@
             "pattern": "^\\d\u002B$",
             "type": "string",
             "description": "Setting this field does nothing. The ad account ID gets set from the path parameter.",
-            "example": "549755885175",
-            "deprecated": true
+            "deprecated": true,
+            "example": "549755885175"
           }
         },
         "description": "Single campaign create item with create-specific defaults."
@@ -50688,7 +50700,11 @@
               "type": "string"
             },
             "description": "\u003C= 2000 characters. The links to additional images for your hotel. Up to ten additional images can be used to show a hotel from different angles. Must begin with http:// or https://.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "https://scene.example.com/image/image_v2.jpg",
+              "https://scene.example.com/image/image_v3.jpg"
+            ]
           },
           "ai_disclosures": {
             "type": "array",
@@ -56821,8 +56837,8 @@
             "minimum": 1,
             "type": "integer",
             "description": "Deprecated: use \u0060total_events_fractional\u0060 instead to avoid rounding errors.\nTotal number of conversion events that are reported in one API call.\n\nIf you are sending one API request for one attributed conversion event then this value should be 1.\nIf you are sending multiple attributed conversion events in one API request then this value should be\nthe total number of attributed conversion events in the request.",
-            "example": 2,
-            "deprecated": true
+            "deprecated": true,
+            "example": 2
           },
           "total_events_fractional": {
             "minimum": 0,
@@ -60700,7 +60716,14 @@
               "$ref": "#/components/schemas/ErrorDetail"
             },
             "description": "Error counts by error code",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              {
+                "error_code": 42,
+                "message": "Invalid email",
+                "count": 20
+              }
+            ]
           },
           "id": {
             "$ref": "#/components/schemas/CustomerListUploadId"
@@ -63550,7 +63573,11 @@
               "type": "string"
             },
             "description": "\u003C= 2000 characters. The links to additional images for your product. Up to ten additional images can be used to show a product from different angles or to show different stages. Must begin with http:// or https://.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "https://scene.example.com/image/image_v2.jpg",
+              "https://scene.example.com/image/image_v3.jpg"
+            ]
           },
           "ai_disclosures": {
             "type": "array",
@@ -63950,8 +63977,8 @@
             "type": "boolean",
             "description": "This attribute is not supported anymore.",
             "nullable": true,
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "color": {
             "type": "string",
@@ -64042,7 +64069,11 @@
               "type": "string"
             },
             "description": "The destinations where this item should NOT appear. Each value must be one of the following (upper or lowercase): \u0027shopping_ads\u0027, \u0027local_inventory_ads\u0027, \u0027free_listings\u0027, \u0027free_local_listings\u0027. Invalid values are dropped during ingestion. Currently only \u0027shopping_ads\u0027 and \u0027free_listings\u0027 take effect; other values are accepted but have no effect. This feature is only available for allowlisted merchants. Please contact your account manager to enable this feature.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "SHOPPING_ADS",
+              "FREE_LISTINGS"
+            ]
           },
           "free_shipping_label": {
             "type": "boolean",
@@ -64074,8 +64105,8 @@
           "id": {
             "type": "string",
             "description": "\u003C= 127 characters. The user-created unique ID that represents the product. Only Unicode characters are accepted.",
-            "example": "DS0294-L",
-            "deprecated": true
+            "deprecated": true,
+            "example": "DS0294-L"
           },
           "installment_price": {
             "type": "string",
@@ -64254,7 +64285,11 @@
               "type": "string"
             },
             "description": "Options for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Color",
+              "Size"
+            ]
           },
           "variant_values": {
             "type": "array",
@@ -64262,7 +64297,11 @@
               "type": "string"
             },
             "description": "Option values for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed. The order of the variant values must be consistent with the order of the variant names.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Red",
+              "Small"
+            ]
           }
         }
       },
@@ -64671,8 +64710,8 @@
             "type": "boolean",
             "description": "This attribute is not supported anymore.",
             "nullable": true,
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "color": {
             "type": "string",
@@ -64763,7 +64802,11 @@
               "type": "string"
             },
             "description": "The destinations where this item should NOT appear. Each value must be one of the following (upper or lowercase): \u0027shopping_ads\u0027, \u0027local_inventory_ads\u0027, \u0027free_listings\u0027, \u0027free_local_listings\u0027. Invalid values are dropped during ingestion. Currently only \u0027shopping_ads\u0027 and \u0027free_listings\u0027 take effect; other values are accepted but have no effect. This feature is only available for allowlisted merchants. Please contact your account manager to enable this feature.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "SHOPPING_ADS",
+              "FREE_LISTINGS"
+            ]
           },
           "free_shipping_label": {
             "type": "boolean",
@@ -64795,8 +64838,8 @@
           "id": {
             "type": "string",
             "description": "\u003C= 127 characters. The user-created unique ID that represents the product. Only Unicode characters are accepted.",
-            "example": "DS0294-L",
-            "deprecated": true
+            "deprecated": true,
+            "example": "DS0294-L"
           },
           "installment_price": {
             "type": "string",
@@ -64975,7 +65018,11 @@
               "type": "string"
             },
             "description": "Options for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Color",
+              "Size"
+            ]
           },
           "variant_values": {
             "type": "array",
@@ -64983,7 +65030,11 @@
               "type": "string"
             },
             "description": "Option values for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed. The order of the variant values must be consistent with the order of the variant names.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Red",
+              "Small"
+            ]
           }
         },
         "additionalProperties": false
@@ -65377,8 +65428,8 @@
             "type": "boolean",
             "description": "This attribute is not supported anymore.",
             "nullable": true,
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "color": {
             "type": "string",
@@ -65469,7 +65520,11 @@
               "type": "string"
             },
             "description": "The destinations where this item should NOT appear. Each value must be one of the following (upper or lowercase): \u0027shopping_ads\u0027, \u0027local_inventory_ads\u0027, \u0027free_listings\u0027, \u0027free_local_listings\u0027. Invalid values are dropped during ingestion. Currently only \u0027shopping_ads\u0027 and \u0027free_listings\u0027 take effect; other values are accepted but have no effect. This feature is only available for allowlisted merchants. Please contact your account manager to enable this feature.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "SHOPPING_ADS",
+              "FREE_LISTINGS"
+            ]
           },
           "free_shipping_label": {
             "type": "boolean",
@@ -65501,8 +65556,8 @@
           "id": {
             "type": "string",
             "description": "\u003C= 127 characters. The user-created unique ID that represents the product. Only Unicode characters are accepted.",
-            "example": "DS0294-L",
-            "deprecated": true
+            "deprecated": true,
+            "example": "DS0294-L"
           },
           "installment_price": {
             "type": "string",
@@ -65681,7 +65736,11 @@
               "type": "string"
             },
             "description": "Options for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Color",
+              "Size"
+            ]
           },
           "variant_values": {
             "type": "array",
@@ -65689,7 +65748,11 @@
               "type": "string"
             },
             "description": "Option values for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed. The order of the variant values must be consistent with the order of the variant names.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Red",
+              "Small"
+            ]
           }
         },
         "description": "The attributes of an item to be updated"
@@ -66099,8 +66162,8 @@
             "type": "boolean",
             "description": "This attribute is not supported anymore.",
             "nullable": true,
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "color": {
             "type": "string",
@@ -66191,7 +66254,11 @@
               "type": "string"
             },
             "description": "The destinations where this item should NOT appear. Each value must be one of the following (upper or lowercase): \u0027shopping_ads\u0027, \u0027local_inventory_ads\u0027, \u0027free_listings\u0027, \u0027free_local_listings\u0027. Invalid values are dropped during ingestion. Currently only \u0027shopping_ads\u0027 and \u0027free_listings\u0027 take effect; other values are accepted but have no effect. This feature is only available for allowlisted merchants. Please contact your account manager to enable this feature.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "SHOPPING_ADS",
+              "FREE_LISTINGS"
+            ]
           },
           "free_shipping_label": {
             "type": "boolean",
@@ -66223,8 +66290,8 @@
           "id": {
             "type": "string",
             "description": "\u003C= 127 characters. The user-created unique ID that represents the product. Only Unicode characters are accepted.",
-            "example": "DS0294-L",
-            "deprecated": true
+            "deprecated": true,
+            "example": "DS0294-L"
           },
           "installment_price": {
             "type": "string",
@@ -66403,7 +66470,11 @@
               "type": "string"
             },
             "description": "Options for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Color",
+              "Size"
+            ]
           },
           "variant_values": {
             "type": "array",
@@ -66411,7 +66482,11 @@
               "type": "string"
             },
             "description": "Option values for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed. The order of the variant values must be consistent with the order of the variant names.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "Red",
+              "Small"
+            ]
           },
           "enhanced_title_desc_status": {
             "$ref": "#/components/schemas/ItemAttributesUpsertRequestEnhancedTitleDescStatus"
@@ -66656,7 +66731,52 @@
               "$ref": "#/components/schemas/UpdateMaskFieldType"
             },
             "description": "The list of product attributes to be updated. Attributes specified in the update mask without a value specified in the body will be deleted from the product item.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "ad_link",
+              "adult",
+              "age_group",
+              "availability",
+              "average_review_rating",
+              "brand",
+              "checkout_enabled",
+              "color",
+              "condition",
+              "custom_label_0",
+              "custom_label_1",
+              "custom_label_2",
+              "custom_label_3",
+              "custom_label_4",
+              "description",
+              "free_shipping_label",
+              "free_shipping_limit",
+              "gender",
+              "google_product_category",
+              "gtin",
+              "item_group_id",
+              "last_updated_time",
+              "link",
+              "material",
+              "min_ad_price",
+              "mpn",
+              "number_of_ratings",
+              "number_of_reviews",
+              "pattern",
+              "price",
+              "product_type",
+              "sale_price",
+              "shipping",
+              "shipping_height",
+              "shipping_weight",
+              "shipping_width",
+              "size",
+              "size_system",
+              "size_type",
+              "tax",
+              "title",
+              "variant_names",
+              "variant_values"
+            ]
           }
         },
         "description": "Object describing an item batch record to update items"
@@ -69417,7 +69537,11 @@
               "type": "string"
             },
             "description": "New list of tags, replacing the current tags. Omit or send \u0060null\u0060 to leave them unchanged; send an empty list to remove all tags.",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "lifestyle",
+              "updated"
+            ]
           }
         },
         "description": "A single asset to update. Omitting a field, or sending it as null, leaves it unchanged. Send an empty tag list to remove all tags; the name cannot be cleared."
@@ -143607,7 +143731,14 @@
               "$ref": "#/components/schemas/ErrorDetail"
             },
             "description": "Error counts by error code",
-            "nullable": true
+            "nullable": true,
+            "example": [
+              {
+                "error_code": 42,
+                "message": "Invalid email",
+                "count": 20
+              }
+            ]
           },
           "id": {
             "$ref": "#/components/schemas/CustomerListUploadId"
@@ -156503,7 +156634,11 @@
                   "$ref": "#/components/schemas/UpdateMaskBidOptionField"
                 },
                 "description": "The list of item bid option fields to be set or updated. Fields specified in the updated mask without a value specified in the \u0060bid_options\u0060 object in the body will be set to \u0060null\u0060. If an item bid option record is being created, fields not specified in the update mask will be initialized to \u0060null\u0060.",
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "BID",
+                  "APP_TYPE_BID_MULTIPLIER_SET"
+                ]
               }
             },
             "description": "Object describing an item bid option upsert operation",
@@ -158068,7 +158203,54 @@
                   "$ref": "#/components/schemas/UpdateMaskFieldType"
                 },
                 "description": "The list of product attributes to be updated. Attributes specified in the update mask without a value specified in the body will be deleted from the product item.",
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "ad_link",
+                  "adult",
+                  "age_group",
+                  "availability",
+                  "average_review_rating",
+                  "brand",
+                  "checkout_enabled",
+                  "color",
+                  "condition",
+                  "custom_label_0",
+                  "custom_label_1",
+                  "custom_label_2",
+                  "custom_label_3",
+                  "custom_label_4",
+                  "description",
+                  "free_shipping_label",
+                  "free_shipping_limit",
+                  "gender",
+                  "google_product_category",
+                  "gtin",
+                  "item_group_id",
+                  "last_updated_time",
+                  "link",
+                  "material",
+                  "min_ad_price",
+                  "mpn",
+                  "number_of_ratings",
+                  "number_of_reviews",
+                  "pattern",
+                  "price",
+                  "product_type",
+                  "sale_price",
+                  "shipping",
+                  "shipping_height",
+                  "shipping_weight",
+                  "shipping_width",
+                  "size",
+                  "size_system",
+                  "size_type",
+                  "tax",
+                  "title",
+                  "variant_names",
+                  "variant_values",
+                  "overlay_id",
+                  "promotion_id"
+                ]
               }
             },
             "description": "An item to be updated"
@@ -165533,7 +165715,10 @@
             "type": "string"
           },
           "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "123456"
+          ]
         },
         "overlay_application_level": {
           "$ref": "#/components/schemas/AdGroupBaseOverlayApplicationLevel"
@@ -165778,7 +165963,10 @@
             "type": "string"
           },
           "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "123456"
+          ]
         },
         "overlay_application_level": {
           "$ref": "#/components/schemas/AdGroupBaseOverlayApplicationLevel"
@@ -166029,7 +166217,10 @@
             "type": "string"
           },
           "description": "IDs of the creative overlays applied at the ad group level. For ad group level overlays, an ad group can have at most one overlay, and \u0060overlay_application_level\u0060 must be \u0060AD_GROUP\u0060.\nThe overlay needs to belong to the ad account owner.\n\nTo remove the overlay from an existing ad group, send an empty list and set \u0060overlay_application_level\u0060 to \u0060NONE\u0060. If you omit this field, the current overlay is kept.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "123456"
+          ]
         },
         "overlay_application_level": {
           "$ref": "#/components/schemas/AdGroupBaseOverlayApplicationLevel"
@@ -166432,7 +166623,11 @@
             "$ref": "#/components/schemas/UpdateMaskBidOptionField"
           },
           "description": "The list of item bid option fields to be set or updated. Fields specified in the updated mask without a value specified in the \u0060bid_options\u0060 object in the body will be set to \u0060null\u0060. If an item bid option record is being created, fields not specified in the update mask will be initialized to \u0060null\u0060.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "BID",
+            "APP_TYPE_BID_MULTIPLIER_SET"
+          ]
         }
       },
       "description": "Object describing an item bid option upsert operation",
@@ -173768,7 +173963,54 @@
             "$ref": "#/components/schemas/UpdateMaskFieldType"
           },
           "description": "The list of product attributes to be updated. Attributes specified in the update mask without a value specified in the body will be deleted from the product item.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "ad_link",
+            "adult",
+            "age_group",
+            "availability",
+            "average_review_rating",
+            "brand",
+            "checkout_enabled",
+            "color",
+            "condition",
+            "custom_label_0",
+            "custom_label_1",
+            "custom_label_2",
+            "custom_label_3",
+            "custom_label_4",
+            "description",
+            "free_shipping_label",
+            "free_shipping_limit",
+            "gender",
+            "google_product_category",
+            "gtin",
+            "item_group_id",
+            "last_updated_time",
+            "link",
+            "material",
+            "min_ad_price",
+            "mpn",
+            "number_of_ratings",
+            "number_of_reviews",
+            "pattern",
+            "price",
+            "product_type",
+            "sale_price",
+            "shipping",
+            "shipping_height",
+            "shipping_weight",
+            "shipping_width",
+            "size",
+            "size_system",
+            "size_type",
+            "tax",
+            "title",
+            "variant_names",
+            "variant_values",
+            "overlay_id",
+            "promotion_id"
+          ]
         }
       },
       "description": "An item to be updated"
@@ -181845,8 +182087,8 @@
           "type": "boolean",
           "description": "This attribute is not supported anymore.",
           "nullable": true,
-          "example": false,
-          "deprecated": true
+          "deprecated": true,
+          "example": false
         },
         "color": {
           "type": "string",
@@ -181937,7 +182179,11 @@
             "type": "string"
           },
           "description": "The destinations where this item should NOT appear. Each value must be one of the following (upper or lowercase): \u0027shopping_ads\u0027, \u0027local_inventory_ads\u0027, \u0027free_listings\u0027, \u0027free_local_listings\u0027. Invalid values are dropped during ingestion. Currently only \u0027shopping_ads\u0027 and \u0027free_listings\u0027 take effect; other values are accepted but have no effect. This feature is only available for allowlisted merchants. Please contact your account manager to enable this feature.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "SHOPPING_ADS",
+            "FREE_LISTINGS"
+          ]
         },
         "free_shipping_label": {
           "type": "boolean",
@@ -181969,8 +182215,8 @@
         "id": {
           "type": "string",
           "description": "\u003C= 127 characters. The user-created unique ID that represents the product. Only Unicode characters are accepted.",
-          "example": "DS0294-L",
-          "deprecated": true
+          "deprecated": true,
+          "example": "DS0294-L"
         },
         "installment_price": {
           "type": "string",
@@ -182149,7 +182395,11 @@
             "type": "string"
           },
           "description": "Options for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "Color",
+            "Size"
+          ]
         },
         "variant_values": {
           "type": "array",
@@ -182157,7 +182407,11 @@
             "type": "string"
           },
           "description": "Option values for this variant. People will see these options next to your Pin and can select the one they want. List them in the order you want them displayed. The order of the variant values must be consistent with the order of the variant names.",
-          "nullable": true
+          "nullable": true,
+          "example": [
+            "Red",
+            "Small"
+          ]
         }
       }
     },
