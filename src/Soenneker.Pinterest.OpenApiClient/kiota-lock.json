@@ -2,7 +2,7 @@
   "descriptionHash": "2EC068562261609C1136B16473A6A69A520A951CB7D75E41221B83A613EBDE983B9BB7719E953A68029E898A100715A16B65CE8CFC583A776CFA287CF6CCECBD",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "PinterestOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Pinterest.OpenApiClient",
